@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hourly Pricing Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hourly Pricing Calculator</h1>
+        
+        <div class="calculator">
+            <!-- Left Side - Input Section -->
+            <div class="input-section">
+                <h2>Enter Pricing</h2>
+                
+                <div class="input-group">
+                    <label for="price3hr">3 Hour Pricing inclusive GST</label>
+                    <input type="number" id="price3hr" placeholder="Enter 3hr price" step="0.01">
+                </div>
+                
+                <div class="input-group">
+                    <label for="price6hr">6 Hour Pricing inclusive GST</label>
+                    <input type="number" id="price6hr" placeholder="Enter 6hr price" step="0.01">
+                </div>
+                
+                <div class="input-group">
+                    <label for="price12hr">12 Hour Pricing inclusive GST</label>
+                    <input type="number" id="price12hr" placeholder="Enter 12hr price" step="0.01">
+                </div>
+                
+                <button onclick="calculatePricing()">Calculate</button>
+                <button onclick="openFullDayCalculator()" class="full-day-btn">Full Day Calculation</button>
+            </div>
+            
+            <!-- Right Side - Results Section -->
+            <div class="results-section">
+                <h2>Base Pricing (After 5% GST Reduction)</h2>
+                
+                <div class="result-item">
+                    <span class="label">3 Hour Base Price:</span>
+                    <span class="value" id="result3hr">₹0.00</span>
+                </div>
+                
+                <div class="result-item">
+                    <span class="label">6 Hour Base Price:</span>
+                    <span class="value" id="result6hr">₹0.00</span>
+                </div>
+                
+                <div class="result-item">
+                    <span class="label">12 Hour Base Price:</span>
+                    <span class="value" id="result12hr">₹0.00</span>
+                </div>
+                
+                <div class="profit-analysis">
+                    <h3>Profit Analysis</h3>
+                    <div class="profit-item">
+                        <span>3hr × 8 bookings: <span id="profit3hr">₹0.00</span></span>
+                    </div>
+                    <div class="profit-item">
+                        <span>6hr × 4 bookings: <span id="profit6hr">₹0.00</span></span>
+                    </div>
+                    <div class="profit-item">
+                        <span>12hr × 2 bookings: <span id="profit12hr">₹0.00</span></span>
+                    </div>
+                    <div class="total-profit">
+                        <span>Total Profit: <span id="totalProfit">₹0.00</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <p>Crafted by Rahul Kumar</p>
+        <p>© 2025 Rahul All rights reserved</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

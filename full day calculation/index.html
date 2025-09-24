@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Day Pricing Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Full Day Pricing Calculator</h1>
+        
+        <div class="calculator">
+            <!-- Left Side - Input Section -->
+            <div class="input-section">
+                <h2>Enter 24 Hour Pricing</h2>
+                
+                <div class="input-group">
+                    <label for="price24hr">24 Hour Full Day Pricing inclusive GST</label>
+                    <input type="number" id="price24hr" placeholder="Enter 24hr price" step="0.01">
+                </div>
+                
+                <button onclick="calculateBreakdown()">Calculate Breakdown</button>
+                <button onclick="openHourlyCalculator()" class="hourly-calc-btn">Hourly Calculator</button>
+            </div>
+            
+            <!-- Right Side - Results Section -->
+            <div class="results-section">
+                <h2>Pricing Breakdown</h2>
+                
+                <div class="breakdown-item">
+                    <div class="breakdown-header">
+                        <span class="duration">3 Hour Package</span>
+                        <span class="percentage">40% of 24hr</span>
+                    </div>
+                    <div class="price-value" id="result3hr">₹0.00</div>
+                </div>
+                
+                <div class="breakdown-item">
+                    <div class="breakdown-header">
+                        <span class="duration">6 Hour Package</span>
+                        <span class="percentage">60% of 24hr</span>
+                    </div>
+                    <div class="price-value" id="result6hr">₹0.00</div>
+                </div>
+                
+                <div class="breakdown-item">
+                    <div class="breakdown-header">
+                        <span class="duration">12 Hour Package</span>
+                        <span class="percentage">80% of 24hr</span>
+                    </div>
+                    <div class="price-value" id="result12hr">₹0.00</div>
+                </div>
+                
+                <div class="summary-section">
+                    <h3>Summary</h3>
+                    <div class="summary-item">
+                        <span>24 Hour Base Price:</span>
+                        <span id="base24hr">₹0.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <p>Crafted by Rahul Kumar</p>
+        <p>© 2025 Rahul All rights reserved</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
